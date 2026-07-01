@@ -1,0 +1,36 @@
+<!doctype html>
+
+<html>
+  <head>
+    <link rel="stylesheet" href="../styles/output.css" />
+  </head>
+
+  <body class="bg-gray-100">
+      <div id="navbar"></div>
+    <div class="max-w-7xl mx-auto p-8">
+      <div class="flex gap-4 mb-6">
+        <input id="search" placeholder="Search" class="border p-2" />
+
+        <select id="sort" class="border p-2">
+          <option value="">Sort</option>
+          <option value="asc">Price ↑</option>
+          <option value="desc">Price ↓</option>
+        </select>
+
+        <a
+          href="./create.html"
+          class="bg-green-500 text-white px-5 py-2 rounded"
+        >
+          Add Product
+        </a>
+      </div>
+
+      <div
+        id="products"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-6 p-4"
+      ></div>
+    </div>
+
+    <script src="../js/index.js" type="module"></script>
+  </body>
+</html>
